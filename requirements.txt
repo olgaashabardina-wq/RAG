@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-openai
+langchain-pinecone
+pinecone
+openai
+requests
+beautifulsoup4
+python-dotenv
+pyTelegramBotAPI
